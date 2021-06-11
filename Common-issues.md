@@ -22,3 +22,14 @@ This is an issue that I have come across while running migrations on some server
 ```
 
 * Save and run `php artisan migrate` command again.
+
+### Running HyperTables Flavour PHP on a remote host instead of running it locally
+
+If you want to run HyperTable Flavour PHP on a remote host instead of your local host, rename the `htaccess_example` file to `.htaccess` and you will be able to access the remote server by using the URL or remote IP address.
+
+### Install dependencies without Composer installed globally
+
+If you are someone like me who doesn't like to install composer globally, then you can simply install composer on your local project folder and install the dependencies from there.
+
+* First download composer to your local folder following the instructions listed here - https://getcomposer.org/download/
+* Instead of running `composer install` run `php composer.phar install` and your Laravel dependencies will be installed on your local project folder.
