@@ -1,5 +1,17 @@
 ## Error in running Laravel migration
 
+### No application encryption key has been specified.
+
+**Your app key is missing**. If you get the following error, don't worry that's because you haven't set an App key. You can specify an App key by providing a hard to guess text as your App key on .env file.
+
+The recommended way is to run the following command on your terminal
+
+```bash
+  php artisan key:generate.
+```
+
+or simply click the **Generate App Key** button on the error page, and in both ways Laravel will generate a strong App key for you.
+
 ### Make sure you can create a table called hypertables in your database
 
 You need to have a table called `hypertables` in your database for HyperTables to function. This table will be created by running a migration in Laravel. This will automatically create a table called `hypertables` in your database.
